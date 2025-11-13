@@ -1,0 +1,133 @@
+****************************
+
+✅ Add a cancel order functionality somewhere.                       FRONTEND
+    Status: Pending   ---->   Cancel Order ()  =>  YES/NO  if(yes) ==> Order Remove
+
+****************************
+
+❌ Add a 'All reviews by you' section somewhere in the Profile.
+
+****************************
+
+✅ Logout button                                                         FRONTEND
+
+****************************
+
+✅   If user = admin      then     'view all feedbacks' somewhere in Dashboard                   
+                                                                            FRONTEND
+
+****************************
+
+✅ Error 404 page
+
+****************************
+
+✅ add magnifying glass to search bar                      FRONTEND
+<i className="bi bi-search" id='magnifier'></i>
+
+****************************
+
+✅  categoryItem page  =  highlight selected category 
+                   &
+           Manage BreadCrumbs 
+
+******************************
+
+✅ Order History  -->  update items and price layout in view details 
+
+✅ ReOrder Logic
+
+******************************
+
+✅ Import Sheri messages
+
+******************************
+
+✅ Remove Inventory Management Link from profile pop-up
+
+*******************************
+
+✅     Cart APIs
+
+*******************************
+
+✅  Admin Dashboard
+<i class="bi bi-menu-button-wide"></i>
+
+*******************************
+        
+✅ Dashboard Inventory Handle
+
+*******************************
+
+✅  Sale Products Row Border Discussion
+
+****************************
+
+✅    Navigate Profile how?
+
+******************************
+
+✅    Navbar Routing
+
+*******************************
+
+✅    Manage Checkout
+
+*******************************
+
+✅  Stopping to go to checkout page, 
+        if the user doesn't have entered shipping addresses
+
+****************************
+
+✅  Integrate Profiles with backend
+
+*******************************
+
+✅  Fix Navbar & Homepage
+
+****************************
+
+✅  Integrate Cart with backend
+
+*******************************
+
+  Fix Image fetching from backend
+                                    ✅ PFP
+                                    ✅ Product 
+
+*******************************
+
+  Fix Products Review Number - Review Add/Del pr update ho values (in ProductDetails)
+  const averageRating = reviews.reduce((sum, r) => sum + r.rating, 0) / (reviews.length || 1);
+
+*******************************
+
+  Notification panel updation
+
+*******************************
+
+✅  Secondary Navbar Linking
+
+*******************************
+
+✅  AddProduct Modal in Inventory --- img fix
+
+*******************************
+
+✅  Share button on ProductDetails
+
+*******************************
+
+  EasyPaisa, JazzCash, Stripe ... 
+
+*******************************
+
+  Placing Order Reduces quantity in db 
+
+*******************************
+
+  Rating update from ratings schema
+
+*******************************

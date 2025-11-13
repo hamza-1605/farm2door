@@ -1,0 +1,28 @@
+.custom-slider {
+    margin-top: 10px;
+    height: 5px;
+    background: #ddd;
+    border-radius: 5px;
+    max-width: 90%;
+}
+
+.custom-slider .thumb {
+  height: 20px;
+  width: 20px;
+  background: #198754;
+  border-radius: 50%;
+  cursor: grab;
+  top: -8px;
+  position: relative;
+}
+
+.custom-slider .track {
+  background: #198754;
+}
+
+
+/* ----------------------------------- */
+
+.card-hover:hover{
+  transform: scale(1.03);
+}

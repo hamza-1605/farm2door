@@ -1,0 +1,7 @@
+.profile-popup {
+  border-radius: 1.5rem;
+}
+
+#listInProfile:hover{
+  color: green !important;
+}

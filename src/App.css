@@ -1,0 +1,322 @@
+#root{
+  background-color: #E6F4EA ;  
+}
+
+/* @keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+} */
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* ✅ Show scrollbar ONLY in this container */
+.message-scroll-container::-webkit-scrollbar {
+  display: block;
+  width: 7px;
+}
+
+.message-scroll-container::-webkit-scrollbar-thumb {
+  /* background-color: rgba(0, 0, 0, 0.5); */
+  background-color: rgb(19, 169, 19);
+  border-radius: 10px;
+}
+
+.message-scroll-container::-webkit-scrollbar-track {
+  background: rgba(5, 255, 9, 0.1);
+}
+
+.custom-hover{
+  transition: 0.5s;
+}
+
+.custom-hover:hover{
+  background-color: #d0ecd0;
+}
+
+#search{
+  max-width: 70%;
+}
+
+#magnifier{
+  position: absolute;
+  right: 20px;
+  top: 7px;
+}
+
+nav i{
+  transition: 0.1s;
+}
+nav i:hover {
+  color: rgb(19, 169, 19);
+}
+
+#secondNav{
+  background-color: rgb(19, 169, 19);
+}
+
+#secondNav li{
+  color: white;
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0px;
+  margin: 0 10px;
+}
+/* #secondNav a:hover{
+  color: rgb(184, 184, 184);
+} */
+#secondNav li::after{
+    content: '';
+    width: 0;
+    height: 2px;
+    background-color: white;
+    position: absolute;
+    left: 0;
+    bottom: 5px;
+    transition: 0.33s;
+}
+#secondNav li:hover::after{
+    width: 100%;
+}
+#magnifier{
+  position: absolute;
+}
+
+/* -------------------------------------------------- */
+/* ----------------  Category Card  ----------------- */
+/* -------------------------------------------------- */
+.my-card{
+  transition: 0.5s transform;
+}
+.my-card:hover{
+  border: 1px solid rgb(19, 169, 19);
+  transform: scale(1.04);
+}
+
+.product-card{
+  transition: 0.5s;
+}
+.product-card:hover{
+  border: 10px solid rgb(19, 169, 19);
+  /* transform: scale(0.95); */
+}
+
+/* ------------------------------------ */
+/* -------------  Footer  ------------- */
+/* ------------------------------------ */
+footer {
+  background-color: white;
+}
+footer h5 {
+  font-weight: bold;
+  color: #343a40;
+}
+footer ul li {
+  margin-bottom: 5px;
+}
+footer ul li a {
+  color: #6c757d;
+  text-decoration: none;
+}
+footer ul li a:hover {
+  color: #28a745;
+}
+.payment-logos img {
+  height: 30px;
+  margin-right: 10px;
+}
+.app-store-buttons img {
+  height: 40px;
+  margin-left: 10px;
+}
+.social-icons a {
+  color: #6c757d;
+  font-size: 20px;
+  margin-left: 15px;
+  text-decoration: none;
+}
+.social-icons a:hover {
+  color: #28a745;
+}
+.copyright {
+  font-size: 14px;
+  color: #6c757d;
+}
+.copyright a {
+  color: #28a745;
+  text-decoration: none;
+}
+.copyright a:hover {
+  text-decoration: underline;
+}
+
+
+/* ------------------------------------ */
+/* -------------  Signup  ------------- */
+/* ------------------------------------ */
+
+.signup-container{
+  display: flex;
+  width: 100%;
+  justify-content: space-evenly;
+}
+.signup-container img{ 
+  flex-basis: 45%;
+  width: 45%;
+}
+.signup-container form{ 
+  flex-basis: 35%;
+}
+
+/* GPT Code to handle Category Name in Category Item Products */
+/* .category-link {
+  word-wrap: break-word;
+  white-space: normal;
+} */
+
+/* ------------------- Dark Mode ------------------------ */
+body.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+/* ------------------------------------------------------ */
+
+.list-group-item.active , .btn-success , .bg-success , .bgsuc, .btn-outline-success:hover{
+  background-color: rgb(19, 169, 19) !important;
+  border-color: #e0ffde !important;
+}
+
+.btn-success:hover{
+  background-color: rgb(20, 200, 20) !important;
+}
+
+.btn-outline-success{
+  color: rgb(19, 169, 19);
+}
+
+.form-check-input:checked {
+  background-color: rgb(19, 169, 19) !important ;
+  border-color: rgb(19, 169, 19) !important ;
+}
+
+/* Optional: customize the focus ring as well */
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.2rem rgba(19, 169, 19, 0.25);
+}
+
+
+.shadow{
+  /* for authentication pages */
+  border-radius: 10px;
+  box-shadow: 5px 5px 2px #a0aaa3;
+}
+
+/* ------------------- Home Slider ---------------------- */
+.slider-container {
+  width: 80%;
+  height: 70vh;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.carousel-caption.no-bg-caption {
+  background: none !important;
+  padding: 0 !important;
+}
+
+.carousel-caption.no-bg-caption h5 {
+  color: white;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.7);
+  background: none;
+}
+
+/* ------------------------------------------------------ */
+
+/* ------------------- Error 404 ------------------------ */
+.notfound-container {
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #333;
+  padding: 20px;
+}
+/* ------------------------------------------------------ */
+
+
+.hover:hover{
+  cursor: pointer;
+}
+
+
+/* ----------------------------------------------------- */
+/* CSS for category card */
+.category-card-rounded {
+  display: flex;
+  justify-content: center;
+}
+
+.rounded-card {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  text-align: center;
+  padding: 10px;
+  background-color: white;
+  transition: 0.4s;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rounded-card:hover{
+  transform: scale(1.1);
+  /* background-color: rgb(221, 221, 221); */
+}
+
+.category-img {
+  width: 60%;
+  height: auto;
+  object-fit: contain;
+}
+/* ----------------------------------------------------- */
+
+
+/* ----------------Order Confirmation------------------- */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1050;
+}
+
+.popup-content {
+  background: white;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 10px;
+  padding: 20px;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* ----------------------------------------------------- */
